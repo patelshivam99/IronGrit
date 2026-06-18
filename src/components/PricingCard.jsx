@@ -79,7 +79,9 @@ export default function PricingCard({
       {/* Action CTA Buttons */}
       <div className="space-y-3 mt-auto">
         <a
-          href={getWhatsAppLink("trial")}
+          href={getWhatsAppLink("join", name, price)}
+          target="_blank"
+          rel="noopener noreferrer"
           className={`w-full inline-flex items-center justify-center py-3.5 rounded-full text-sm font-sans font-bold uppercase tracking-widest transition-all duration-300 hover:scale-[1.02] ${
             isPopular
               ? "bg-accent hover:bg-accent-hover text-bg shadow-lg shadow-accent/20"
