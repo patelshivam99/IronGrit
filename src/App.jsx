@@ -15,7 +15,6 @@ import MembershipComparison from "./sections/MembershipComparison";
 import Contact from "./sections/Contact";
 import ReadyToTransform from "./sections/ReadyToTransform";
 import Footer from "./sections/Footer";
-import StickyMobileCTA from "./components/StickyMobileCTA";
 
 export default function App() {
   useEffect(() => {
@@ -126,9 +125,6 @@ export default function App() {
 
       {/* Site Footer */}
       <Footer />
-
-      {/* Sticky Bottom Actions on Small Screens */}
-      <StickyMobileCTA />
     </div>
   );
 }
